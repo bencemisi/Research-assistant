@@ -1,0 +1,35 @@
+# Python csomagok listája
+# Használat: pip install -r requirements.txt
+
+# LangChain és kapcsolódó csomagok
+langsmith
+langgraph
+langchain-ollama
+langchain-openai
+langchain-core
+langchain-tavily
+pydantic
+python-dotenv
+rich
+nest-asyncio
+
+# Voice input - Speech to Text (Whisper)
+openai-whisper
+sounddevice
+soundfile
+numpy
+pydub
+scipy
+
+# Modern GUI
+customtkinter
+Pillow
+
+# Evaluation - Intent extraction
+keybert
+spacy
+
+# Példa csomagok (távolítsd el vagy cseréld ki a szükséges csomagokra)
+# pandas==2.0.3
+# matplotlib==3.7.1
+# requests==2.31.0
